@@ -1,8 +1,27 @@
 # 변경 이력
 
-언어: [English](CHANGELOG.md) | [한국어](CHANGELOG.ko.md)
+언어: [English](../CHANGELOG.md) | [한국어](CHANGELOG.ko.md)
 
 사용자에게 보이는 주요 변경 사항을 기록합니다.
+
+## [1.0.1] - 2026-07-25
+
+### 배포
+
+- 읽기 전용 package root와 쓰기 가능한 LocalState runtime data를 분리한 Microsoft Store 배포 프로필을 추가했습니다.
+- 인접한 runtime package를 사용하는 기존 Portable 배포 동작은 그대로 유지했습니다.
+- 다국어 Portable 배포 안내문과 Store package 로컬 테스트 도구를 추가했습니다.
+
+### 설치 안정성
+
+- 관리형 및 외부 ComfyUI 설치 작업의 임시 tooling path를 통일해 Git, pip, 압축 해제, venv 생성에서 발생할 수 있는 Windows 긴 경로 실패를 줄였습니다.
+- 중단된 다운로드, 취소, 브라우저 전환, shell 실행 요청 뒤의 setup action 처리를 보강했습니다.
+- setup scroll 연출을 설치와 복구 결과에서 분리해 시각 연출의 완료 대기가 action 결과를 막지 않도록 했습니다.
+
+### 명확성
+
+- 현재 Windows 채널과 향후 배포 대상을 구분하기 위해 build channel 이름을 `Store`에서 `MicrosoftStore`로 변경했습니다.
+- setup 카드에서 긴 ComfyUI 설치 경로 대신 다국어 설치 바로가기를 표시하고, 실제 물리 경로는 tooltip으로 유지했습니다.
 
 ## [1.0.0.2] - 2026-07-21
 

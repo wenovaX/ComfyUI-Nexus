@@ -1,13 +1,10 @@
 key,text
-command.menu.title,NEXUS 指令
-command.menu.subtitle,伺服器、設定、身分
 command.menu.settings,設定
 command.menu.about,關於 NEXUS
 command.menu.exit,結束 NEXUS
 common.close,關閉
 common.save,儲存
 common.cancel,取消
-common.continue,繼續
 common.delete,刪除
 common.rename,重新命名
 common.open,開啟
@@ -46,7 +43,6 @@ core_link.patch_local_hud_message,要將本機 HUD 檔案複製到目前 ComfyUI
 core_link.hud_patch_complete_title,HUD 修補完成
 core_link.hud_patch_failed_title,HUD 修補失敗
 core_link.bridge_patch_unavailable_title,Nexus Bridge 修補不可用
-core_link.bridge_patch_missing_hud_message,ComfyUI-HUD 未安裝或不完整。\n\n目標：\n{0}
 core_link.bridge_patch_missing_source_message,找不到封裝的 Nexus bridge 檔案。\n\n來源：\n{0}
 core_link.patch_nexus_bridge_title,修補 Nexus Bridge
 core_link.patch_nexus_bridge_message,要將封裝的 Nexus bridge 檔案複製到獨立的 ComfyUI-NexusBridge 擴充中嗎？\n\n來源：\n{0}\n\n目標：\n{1}
@@ -129,14 +125,13 @@ views.overlays.loading_overlay_view.recover_runtime_and_boot_message,這將同�
 views.overlays.loading_overlay_view.preparing_runtime_cleanup_recovery,正在準備執行環境清理恢復。\n在維護完成前，輸入已鎖定。
 views.overlays.loading_overlay_view.stopping_runtime_processes,正在停止執行程序並清理 LocalRuntime
 views.overlays.loading_overlay_view.retry_cleanup,重試清理
-views.overlays.loading_overlay_view.runtime_cleanup_complete_setup,執行環境清理完成。現在將恢復設定。
 views.overlays.loading_overlay_view.backend_alive_waiting_for_port,後端程序已啟動。\n正在等待 ComfyUI 連接埠接受連線。
 views.overlays.loading_overlay_view.repairing_runtime_before_backend_launch,正在啟動後端前修復執行環境依賴。\n即時日誌如下。
 views.overlays.loading_overlay_view.starting_backend_process,正在啟動 ComfyUI 伺服器。\n即時伺服器日誌顯示在下方。
 views.overlays.loading_overlay_view.maintenance_completed_setup,維護已完成。\n正在恢復設定。
 views.overlays.loading_overlay_view.backend_ready_handoff,ComfyUI 伺服器已就緒。\n正在連接 Nexus 介面。
 views.overlays.loading_overlay_view.backend_online_title,後端線上
-views.overlays.loading_overlay_view.comfyui_ready_loading_nexus_interface,ComfyUI 已就緒。正在載入 Nexus 介面。
+views.overlays.loading_overlay_view.comfyui_ready_loading_nexus_interface,ComfyUI 已就緒。\n正在載入 Nexus 介面。
 views.overlays.loading_overlay_view.finalizing_nexus_link,正在完成 NEXUS 連結...
 views.overlays.loading_overlay_view.nexus_app_entry_not_connected,Nexus App Entry 未連線。
 views.overlays.loading_overlay_view.booting,正在引導
@@ -153,7 +148,7 @@ views.overlays.loading_overlay_view.use_compact_host_without_spaces,請使用不
 views.overlays.loading_overlay_view.set_port_used_when_nexus_starts_comfyui,設定 Nexus 啟動 ComfyUI 時使用的連接埠。
 views.overlays.loading_overlay_view.use_port_between_1_and_65535,請使用 1 到 65535 之間的連接埠。
 views.overlays.loading_overlay_view.launching_nexus,正在啟動 Nexus
-views.overlays.loading_overlay_view.setup_complete_initializing_nexus_shell,設定已完成。正在初始化 Nexus 外殼。
+views.overlays.loading_overlay_view.setup_complete_initializing_nexus_shell,設定已完成。\n正在初始化 Nexus 外殼。
 views.overlays.loading_overlay_view.system_booting,系統引導中...
 views.overlays.loading_overlay_view.launch_link_missing,缺少啟動連結
 views.overlays.loading_overlay_view.launch_failed,啟動失敗
@@ -190,7 +185,6 @@ views.overlays.settings_overlay_view.tools,工具
 views.overlays.settings_overlay_view.server,伺服器
 views.overlays.settings_overlay_view.maintenance,維護
 views.overlays.settings_overlay_view.extensions,擴充功能
-views.overlays.settings_overlay_view.about,關於
 views.overlays.settings_overlay_view.runtime_source,執行環境源
 views.overlays.settings_overlay_view.local,本地
 views.overlays.settings_overlay_view.custom,自定義
@@ -203,10 +197,10 @@ views.overlays.settings_overlay_view.comfy_core_source,ComfyUI 源
 views.overlays.settings_overlay_view.comfy_core_source_remote_detail,遠端 Git 源。
 views.overlays.settings_overlay_view.comfy_core_source_builtin_detail,Nexus 相容源。
 views.overlays.settings_overlay_view.comfy_core_source_external_detail,外部路徑使用自己的源。
-views.overlays.settings_overlay_view.comfy_core_source_remote_scheduled,已排程同步遠端源。儲存並重新啟動伺服器後會在啟動前套用。
-views.overlays.settings_overlay_view.comfy_core_source_builtin_scheduled,已排程使用內建相容源。儲存並重新啟動伺服器後會在啟動前套用。
+views.overlays.settings_overlay_view.comfy_core_source_remote_scheduled,已排程同步遠端來源。\n請儲存並重新啟動伺服器，以便在啟動前套用。
+views.overlays.settings_overlay_view.comfy_core_source_builtin_scheduled,已排程使用內建相容來源。\n請儲存並重新啟動伺服器，以便在啟動前套用。
 views.overlays.settings_overlay_view.comfy_core_source_unchanged,ComfyUI 源與已儲存設定一致。
-views.overlays.settings_overlay_view.comfy_core_source_builtin_check,內建相容源由 Nexus 管理。變更源選項並重新啟動即可套用。
+views.overlays.settings_overlay_view.comfy_core_source_builtin_check,Nexus 正在管理內建相容來源。\n請變更來源選項並重新啟動伺服器以套用。
 views.overlays.settings_overlay_view.system,系統
 views.overlays.settings_overlay_view.built_in,內建
 views.overlays.settings_overlay_view.runtime_mode,執行環境模式
@@ -235,12 +229,12 @@ settings.maintenance.queue_title,正在加入維護工作
 settings.maintenance.queue_detail,正在將所選維護步驟加入下一次啟動檢查清單...
 settings.maintenance.reset_settings_title,重設 Nexus 設定？
 settings.maintenance.reset_settings_message,這會將 nexus_settings.json 還原為預設值。\n已安裝的執行環境檔案、備份、外部 ComfyUI 資料夾與外部模型庫不會被刪除。\n維護步驟完成後，Nexus 會返回設定流程。
-settings.maintenance.reset_settings_scheduled,已排程重設設定。正在準備維護復原...
+settings.maintenance.reset_settings_scheduled,已排程重設設定。\n正在準備維護復原...
 settings.maintenance.purge_runtime_title,重設本地執行環境？
 settings.maintenance.purge_runtime_message,這會刪除 Nexus 管理的執行環境檔案：\n{0}\n\n刪除內容包含 built-in ComfyUI、built-in Python/Git、受管理的 .venv、內部 models，以及 LocalRuntime/Installed 中的受管理 custom_nodes。\n\n外部 ComfyUI 資料夾與外部模型庫不會被刪除。\n以下位置中的備份會保留：\n{1}\n\n如果需要保留內部 models 或 custom_nodes，請先建立備份。
 settings.maintenance.purge_runtime_queue_title,正在準備執行環境重設
 settings.maintenance.purge_runtime_queue_detail,正在準備維護復原檢查清單...
-settings.maintenance.purge_runtime_scheduled,已排程重設本地執行環境。正在準備維護復原...
+settings.maintenance.purge_runtime_scheduled,已排程重設本機執行環境。\n正在準備維護復原...
 settings.venv.create_title,建立 .venv？
 settings.venv.reset_title,重設 .venv？
 settings.venv.delete_title,刪除 .venv？
@@ -254,15 +248,13 @@ settings.venv.queue_create_title,正在加入 VENV 建立
 settings.venv.queue_rebuild_title,正在加入 VENV 重建
 settings.venv.queue_delete_title,正在加入 VENV 刪除
 settings.venv.queue_detail,正在儲存所選執行環境計畫並更新下一次啟動檢查清單...
-settings.venv.create_scheduled,已排程建立 .venv。重新啟動伺服器後會在啟動前建立。
-settings.venv.rebuild_scheduled,已排程重建 .venv。重新啟動伺服器後會在啟動前重新建立。
-settings.venv.delete_scheduled,已排程刪除 .venv。重新啟動伺服器後會在啟動前刪除。
+settings.venv.create_scheduled,已排程建立 .venv。\n請重新啟動伺服器，以便在啟動前建立。
+settings.venv.rebuild_scheduled,已排程重建 .venv。\n請重新啟動伺服器，以便在啟動前重建。
+settings.venv.delete_scheduled,已排程刪除 .venv。\n請重新啟動伺服器，以便在啟動前移除。
 views.overlays.settings_overlay_view.runtime_backup,執行環境備份
-views.overlays.settings_overlay_view.create_or_restore_manual_runtime_backups_before_risky_ma,在執行維護前建立或還原執行環境備份。
 views.overlays.settings_overlay_view.backup,備份
 views.overlays.settings_overlay_view.restore,還原
 views.overlays.settings_overlay_view.open_backups,開啟備份資料夾
-views.overlays.settings_overlay_view.backups_can_be_large_delete_or_move_them_after_use_to_fr,備份檔案可能較大
 views.overlays.settings_overlay_view.settings_reset,設定重設
 views.overlays.settings_overlay_view.reset_nexus_settings_to_defaults_installed_runtime_files,將 Nexus 設定重設為預設值（保留已安裝檔案）。
 views.overlays.settings_overlay_view.reset_settings,重設設定
@@ -301,13 +293,13 @@ settings.extensions.confirm_sync_message,Nexus 會在下次啟動時排定所選
 settings.extensions.confirm_reinstall_message,Nexus 會在下次啟動時排定刪除所選擴充功能資料夾、重新 clone，並執行安裝流程。\n\n已選擇：\n- {0}
 settings.extensions.queue_sync,排定同步
 settings.extensions.queue_reinstall,排定重新安裝
-settings.extensions.sync_scheduled,已排定所選擴充功能同步/更新。重新啟動伺服器後會在啟動前執行。
-settings.extensions.reinstall_scheduled,已排定所選擴充功能重新安裝。重新啟動伺服器後會在啟動前執行。
+settings.extensions.sync_scheduled,已排程同步或更新所選擴充功能。\n請重新啟動伺服器，以便在啟動前執行。
+settings.extensions.reinstall_scheduled,已排程重新安裝所選擴充功能。\n請重新啟動伺服器，以便在啟動前執行。
 settings.extensions.repair_queued,受管理擴充功能修復已排定到下次啟動。
 settings.extensions.scanning_status,正在掃描 Nexus 管理的擴充功能...
-settings.extensions.scan_ready,所有受管理擴充功能已準備就緒。資料夾：{0}
-settings.extensions.scan_missing,有缺失的受管理擴充功能。資料夾：{0}
-settings.extensions.scan_failed_status,擴充功能掃描失敗。資料夾：{0}
+settings.extensions.scan_ready,所有受管理擴充功能已準備就緒。\n資料夾：{0}
+settings.extensions.scan_missing,有缺失的受管理擴充功能。\n資料夾：{0}
+settings.extensions.scan_failed_status,擴充功能掃描失敗。\n資料夾：{0}
 settings.extensions.pending_title_all,修復受管理擴充功能
 settings.extensions.pending_title_count,修復 {0} 個受管理擴充功能
 settings.extensions.pending_detail_all,只同步並重新安裝 Nexus 管理的必要自訂節點。其他自訂節點不會被修改。
@@ -390,16 +382,9 @@ views.overlays.settings_overlay_view.full_process_output_for_the_latest_settings
 views.rail.rail_view.assets,資產
 views.rail.rail_view.media_assets,媒體資產
 views.rail.rail_view.node_library,節點庫
-views.rail.rail_view.comfyui_assets,ComfyUI 媒體資產
 views.rail.rail_view.toggle_apps,切換應用
 views.rail.rail_view.templates,範本
 views.rail.rail_view.settings,設定
-views.rail.rail_view.main_menu,主選單
-views.rail.tools.apps.apps_view.apps,應用
-views.rail.tools.apps.apps_view.workflow_designer,工作流設計器
-views.rail.tools.apps.apps_view.advanced_node_graph_orchestration_and_management,進階節點圖編排與管理。
-views.rail.tools.apps.apps_view.asset_manager,資產管理器
-views.rail.tools.apps.apps_view.centralized_control_for_all_your_models_and_outputs,集中管理所有模型與輸出。
 views.rail.tools.assets.assets_browser_view.assets,資產
 views.rail.tools.assets.assets_browser_view.current_location,目前位置
 views.rail.tools.assets.assets_browser_view.model_libraries,模型庫
@@ -415,7 +400,6 @@ views.rail.tools.assets.assets_browser_view.updating_assets,正在更新資產..
 views.rail.tools.media_assets.media_assets_view.title,媒體資產
 views.rail.tools.media_assets.media_assets_view.refresh,重新整理媒體資產
 views.rail.tools.media_assets.media_assets_view.open_folder,開啟目前媒體資料夾
-views.rail.tools.media_assets.media_assets_view.open_folder_short,資料夾
 views.rail.tools.media_assets.media_assets_view.output,Output
 views.rail.tools.media_assets.media_assets_view.input,Input
 views.rail.tools.media_assets.media_assets_view.output_feed_title,生成結果
@@ -424,7 +408,6 @@ views.rail.tools.media_assets.media_assets_view.empty_title,尚無媒體資產
 views.rail.tools.media_assets.media_assets_view.empty_description,生成或匯入的影像檔案會顯示在這裡。
 views.rail.tools.media_assets.media_assets_view.loading_title,準備縮圖
 views.rail.tools.media_assets.media_assets_view.loading_description,正在掃描目前媒體資料夾...
-views.rail.tools.media_assets.media_assets_view.delete_selected_count,已選取 {0} 個媒體檔案
 views.rail.tools.media_assets.media_assets_view.delete_selected_message,刪除已選取的 {0} 個媒體檔案？
 views.rail.tools.media_assets.media_assets_view.sort_recent_desc,最新 ↓
 views.rail.tools.media_assets.media_assets_view.sort_recent_asc,最舊 ↑
@@ -436,7 +419,6 @@ views.rail.tools.media_assets.media_assets_view.move_to,移動到...
 views.rail.tools.media_assets.media_assets_view.move_picker_title,移動媒體檔案
 views.rail.tools.media_assets.media_assets_view.move_confirm_title,移動媒體檔案
 views.rail.tools.media_assets.media_assets_view.move_confirm_message,移動選取的 {0} 個媒體檔案？\n原始檔案會從目前位置移除。\n目標：{1}
-views.rail.tools.media_assets.media_assets_view.move_conflict_title,名稱衝突
 views.rail.tools.media_assets.media_assets_view.move_conflict_message,目標位置已有同名檔案。\n衝突的檔案會自動重新命名後移動。
 views.rail.tools.media_assets.media_assets_view.move,移動
 views.rail.tools.node_library.node_library_view.expand_all,全部展開
@@ -455,8 +437,6 @@ views.rail.tools.node_library.node_library_view.clear_search,清除節點搜尋
 views.rail.tools.node_library.node_library_view.clear_search_help,清除節點搜尋文字。
 views.rail.tools.node_library.node_library_view.updating_nodes,正在更新節點...
 views.shell.header_toolbar_tray_view.enter_app_mode,應用模式
-views.shell.header_toolbar_tray_view.workflow_actions,工作流操作
-views.shell.header_toolbar_tray_view.graph,圖表
 views.shell.header_toolbar_tray_view.menu,選單
 views.shell.header_toolbar_tray_view.main_menu,主選單
 views.shell.header_toolbar_tray_view.jobs,任務
@@ -490,8 +470,6 @@ views.shell.header_view.no_workflow_selected,未選擇工作流
 views.overlays.settings_overlay_view.language,語言
 views.overlays.settings_overlay_view.choose_the_language_used_by_the_nexus_shell,選擇介面語言。
 views.overlays.settings_overlay_view.select_language,選擇語言
-views.rail.rail_view.transition_loading_title,準備中
-views.rail.rail_view.transition_loading_description,正在穩定目前面板...
 views.overlays.media_viewer.delete_tooltip,刪除目前的媒體檔案
 views.overlays.media_viewer.close_tooltip,關閉媒體檢視器
 views.overlays.media_viewer.zoom,縮放
@@ -505,7 +483,6 @@ views.overlays.media_viewer.esc_key,ESC
 views.overlays.media_viewer.drag_key,DRAG
 views.overlays.media_viewer.previous_next,上一張 / 下一張
 views.overlays.media_viewer.move_image,移動影像
-views.overlays.media_viewer.pan_freely,自由拖曳
 views.overlays.media_viewer.play_pause,播放 / 暫停
 views.overlays.media_viewer.zoom_in,放大
 views.overlays.media_viewer.zoom_out,縮小
@@ -550,12 +527,6 @@ model_thumbnail.set_primary_failed_title,設定主要縮圖失敗
 model_thumbnail.set_primary_failed_message,Nexus 無法將所選圖片設為主要縮圖。
 model_thumbnail.set_primary_complete_title,主要縮圖已更新
 model_thumbnail.set_primary_complete_message,目前主要縮圖：{0}
-views.overlays.product_setup_view.vanguard,先鋒
-views.overlays.product_setup_view.architect,建築師
-views.overlays.product_setup_view.venv,VENV
-views.overlays.settings_overlay_view.python_source,Python 源
-views.overlays.settings_overlay_view.venv,VENV
-views.overlays.settings_overlay_view.direct,直接
 workflow.dialog.workflow_missing_title,工作流缺失
 workflow.dialog.tracked_workflow_missing_message,正在追蹤的工作流檔案已不存在。
 workflow.dialog.rename_file_title,重新命名工作流檔案
@@ -566,7 +537,7 @@ workflow.dialog.file_exists_title,檔案已存在
 workflow.dialog.file_exists_message,{0} 已存在。
 workflow.dialog.workflow_path_not_found,找不到 {0}。
 workflow.batch_operation.blocker_title,正在更新工作流
-workflow.batch_operation.blocker_detail,正在處理 {0} 個項目。請稍候...
+workflow.batch_operation.blocker_detail,正在處理 {0} 個項目。\n請稍候...
 workflow.bookmark_hud.bookmarked,已收藏
 workflow.bookmark_hud.available,可用
 workflow.bookmark_hud.no_workflow_files,在設定的 ComfyUI workflows 資料夾中找不到工作流檔案。
@@ -588,7 +559,6 @@ views.rail.tools.assets.assets_browser_view.rail_error,側欄錯誤：{0}
 views.rail.tools.assets.file_operations.move_title,移動檔案
 views.rail.tools.assets.file_operations.move_button,移動
 views.rail.tools.assets.file_operations.move_single_message,是否將「{0}」移動到「{1}」？
-views.rail.tools.assets.file_operations.move_multiple_message,是否將 {0} 個項目移動到「{1}」？
 views.rail.tools.assets.file_operations.move_multiple_file_message,是否將 {0} 個檔案移動到「{1}」？\n\n{2}
 views.rail.tools.assets.file_operations.move_more_items_message,...還有 {0} 個檔案
 views.rail.tools.assets.file_operations.new_folder_name,新增資料夾
@@ -644,8 +614,6 @@ setup.model_library.title,外部模型庫
 setup.model_library.description,可以將大型模型檔案保存在 ComfyUI 外部。\n這樣重新安裝、備份和多個 ComfyUI 共用模型會更方便。
 setup.model_library.not_connected,尚未連接外部模型庫。\n這是選用設定，也可以稍後在設定中新增。
 setup.model_library.connected_count,已連接 {0} 個外部模型庫根目錄。\n將於下次啟動 ComfyUI 時套用。
-setup.model_library.unchanged,所選模型庫已連接。
-setup.model_library.duplicate,此模型庫已註冊。
 setup.model_library.folder_picker_title,選擇模型庫資料夾
 setup.model_library.remove_failed,無法移除所選模型庫。
 model_libraries.service.duplicate_path,此模型庫已註冊：{0}
@@ -697,15 +665,12 @@ settings.runtime_backup.format_changed,備份格式已更新。\n備份前將重
 settings.runtime_backup.operation_failed,執行環境備份失敗。\n{0}
 settings.runtime_backup.backup_complete,執行環境備份已完成。\n{0}
 settings.runtime_backup.restore_confirm_title,還原執行環境備份？
-settings.runtime_backup.restore_confirm_message,所選備份將複製到目前的 ComfyUI 執行環境。\n還原後請重新啟動伺服器以重新載入檔案。
-settings.runtime_backup.restore_complete,執行環境備份已還原。\n請重新啟動伺服器以使用還原的資料。
 settings.runtime_backup.delete_title,刪除執行環境備份
 settings.runtime_backup.delete_confirm_title,刪除執行環境備份？
 settings.runtime_backup.delete_confirm_message,這會永久刪除所選 Nexus 備份。\n\n{0}\n\n不會影響目前的 ComfyUI 執行環境。
 settings.runtime_backup.delete_complete,執行環境備份已刪除。
 settings.runtime_backup.status_complete,已完成
 settings.runtime_backup.status_incomplete,未完成
-settings.runtime_backup.ready_to_restore,已準備還原所選備份。
 settings.runtime_backup.none_selected,未選擇執行環境備份。
 settings.runtime_backup.ready_to_delete,已選擇 {0} 作為刪除目標。
 settings.runtime_backup.open_failed,無法開啟執行環境備份資料夾。
@@ -722,7 +687,6 @@ settings.runtime_backup.restore_merge_complete_restarting,執行環境合併還�
 settings.runtime_backup.restore_merge_failed,執行環境合併還原失敗。\n{0}
 settings.runtime_backup.blocker_title,正在還原執行環境
 settings.runtime_backup.blocker_preparing,正在為安全的合併還原準備 ComfyUI...
-settings.runtime_backup.blocker_stopping_server,正在安全停止 ComfyUI 伺服器...
 settings.runtime_backup.blocker_merging,正在合併已驗證的備份檔案...
 settings.runtime_backup.blocker_complete,執行環境還原已完成。
 settings.runtime_backup.restore_no_changes_title,沒有需要還原的變更
@@ -806,10 +770,10 @@ setup.status.config,設定
 setup.status.edit,編輯
 setup.common.probing,正在偵測系統環境...
 setup.common.pending_detail,等待中...
+setup.common.open_link,開啟下載連結
 setup.common.option_install_builtin,安裝內建
 setup.common.option_manual_selection,手動選擇
 setup.common.option_keep_next,保留現有（下一步）
-setup.common.install_service_missing,安裝服務尚未初始化。
 setup.common.probe_failed,{0} 偵測失敗：{1}
 setup.git.title,Git Core Engine
 setup.git.description,用於同步 ComfyUI 和 custom nodes 的版本控制系統。
@@ -825,13 +789,14 @@ setup.git.using_builtin,正在使用內建 Git v{0}
 setup.git.custom_selected,已選擇 Custom Git 路徑。
 setup.git.using_custom,正在使用 Custom Git：{0}
 setup.git.system_unavailable,System Git 缺失或無法存取。請切換到 Built-in 模式或重新全域安裝。
-setup.git.install_service_missing,安裝服務尚未初始化，目前階段無法解壓 Git 套件。
 setup.git.extract_success,Git 套件已成功解壓。
 setup.git.extract_failed,解壓 Git 失敗：{0}
 setup.python.title,Python Runtime
 setup.python.description,用於執行 ComfyUI backend 的獨立 Python 引擎。
 setup.python.system_detected,已偵測到 System Python (v{0})。
 setup.python.system_missing,未找到 System Python。需要安裝內建版本。
+setup.python.system_pip_unavailable,已找到 System Python，但 pip 無法使用。請使用內建版本或選擇其他 Python 可執行檔。
+setup.python.system_unsupported_environment,已找到 System Python，但它是 MSYS/MinGW 環境。請使用內建版本或標準 Windows Python 安裝。
 setup.python.option_system,使用 System Python
 setup.python.option_system_description,使用系統 Python v{0}。
 setup.python.option_builtin_description,安裝隔離的 Python runtime。
@@ -842,12 +807,15 @@ setup.python.using_builtin,正在使用內建 Python v{0}
 setup.python.custom_selected,已選擇 Custom Python 路徑。
 setup.python.using_custom,正在使用 Custom Python：{0}
 setup.python.system_unavailable,已選擇 System Python，但無法使用。請切換到 Built-in。
+setup.python.selected_pip_unavailable,所選 Python 未提供可用的 pip。請使用內建版本或選擇其他 Python 可執行檔。
+setup.python.selected_unavailable,無法啟動所選 Python 可執行檔。請使用內建版本或選擇其他 Python 可執行檔。
+setup.python.selected_unsupported_environment,所選 Python 是不受支援的 MSYS/MinGW 環境。請使用內建版本或標準 Windows Python 安裝。
 setup.python.install_success,Python runtime 已安裝。
 setup.python.install_failed,安裝 Python runtime 失敗：{0}
 setup.comfy_core.title,ComfyUI Core & Venv
+setup.comfy_core.open_installation,開啟 ComfyUI 安裝資料夾
 setup.comfy_core.description,主要 backend 原始碼和 Python virtual environment。
 setup.comfy_core.ready_to_install,ComfyUI Core 和 .venv 已準備安裝。
-setup.comfy_core.option_default_path,使用預設路徑
 setup.comfy_core.option_remote_latest,遠端最新
 setup.comfy_core.option_remote_latest_description,Git 遠端最新 ComfyUI。
 setup.comfy_core.option_builtin_source,內建相容版本
@@ -874,6 +842,8 @@ setup.base_model.option_browser_download_description,開啟模型 URL。\n完成
 setup.base_model.option_skip,暫時略過
 setup.base_model.skipped,已略過 Base model 下載。
 setup.base_model.browser_download_started,已在瀏覽器中開啟模型下載。\n完成後請放入下方路徑。
+setup.base_model.browser_download_requested,如果下載沒有自動開始，請點擊下方連結。\n請將完成的檔案放入 checkpoints 資料夾。
+setup.base_model.open_checkpoints,開啟 checkpoints 資料夾
 setup.base_model.browser_open_failed,無法開啟模型下載 URL。
 setup.base_model.browser_open_failed_with_error,無法開啟模型下載 URL：{0}
 setup.base_model.download_success,Base model 已下載。
@@ -884,7 +854,7 @@ setup.extensions.item_installed,{0}: 已安裝
 setup.extensions.item_pending,{0}: 等待安裝
 setup.extensions.check_failed,Extension 檢查失敗：{0}
 setup.extensions.option_install,安裝 Extensions
-setup.extensions.prepare_success,代管 extensions 已準備好。Python 安裝腳本會在伺服器啟動前執行。
+setup.extensions.prepare_success,受管理擴充功能已準備完成。\n將在伺服器啟動前執行 Python 安裝指令碼。
 setup.extensions.install_failed,安裝 Manager/Extensions 失敗：{0}
 common.next,下一步
 setup.action.launch_nexus,啟動 NEXUS
@@ -940,10 +910,9 @@ loading.bridge_timeout_title,Nexus 連線逾時
 loading.bridge_timeout_detail,Nexus 未能完成與 ComfyUI 的連線。請檢查 Nexus bridge 擴充後再試一次。
 loading.bridge_timeout_status,NEXUS CONNECTION TIMEOUT // SETUP AVAILABLE
 toast.interrupting_job,正在中斷目前任務...
-setup.gpu.scanning,掃描中...
 setup.console.boot_canceled,伺服器就緒前啟動流程已取消。
 setup.console.boot_failed_with_message,啟動流程失敗：{0}
-setup.console.maintenance_completed,Setup maintenance 已完成。啟動前請繼續完成設定。
+setup.console.maintenance_completed,設定維護已完成。\n請在啟動前繼續完成設定。
 views.shell.header_view.nexus_status,Nexus 狀態
 views.shell.header_view.nexus_status_help,開啟目前 Nexus 狀態操作。
 views.rail.rail_view.collapse,收合側欄
@@ -960,14 +929,6 @@ views.overlays.canvas_toolbar_view.map_help,切換 ComfyUI 小地圖。
 views.overlays.canvas_toolbar_view.links_help,切換 ComfyUI 連線可見性。
 views.shell.control_deck_view.reboot,重新啟動系統
 views.shell.control_deck_view.reboot_help,使用目前 Nexus 設定重新啟動 ComfyUI 後端。
-views.shell.control_deck_view.bridge_trace,Bridge 追蹤
-views.shell.control_deck_view.bridge_trace_help,切換詳細 Nexus Bridge 診斷。
-views.shell.control_deck_view.web_logs,Web 日誌
-views.shell.control_deck_view.web_logs_help,切換 ComfyUI WebView 日誌轉送。
-views.shell.control_deck_view.devtools,DevTools
-views.shell.control_deck_view.devtools_help,切換 WebView DevTools 存取。
-views.shell.control_deck_view.ui_isolation,UI 隔離
-views.shell.control_deck_view.ui_isolation_help,切換 ComfyUI Web UI 隔離規則。
 views.shell.control_deck_view.patch_hud,修補本地 HUD
 views.shell.control_deck_view.patch_hud_help,將本地 HUD 修補複製到目前 ComfyUI custom nodes 資料夾。
 views.shell.control_deck_view.patch_bridge,修補 Nexus Bridge
@@ -1003,3 +964,4 @@ views.overlays.command_menu_view.about_help,開啟 Nexus 版本與執行環境�
 views.overlays.command_menu_view.exit_help,關閉 Nexus。若 ComfyUI 正在執行，可選擇如何處理伺服器。
 views.overlays.canvas_mode_menu_view.select_help,使用選取模式操作節點與畫布物件。
 views.overlays.canvas_mode_menu_view.hand_help,使用 hand 模式平移畫布。
+tooling.path.drive_notice,"Nexus 臨時安裝工具磁碟機\n\n此磁碟機出現的原因\n僅當 Python、Git、pip 或解壓縮等安裝工具正在執行時，Nexus 才會建立臨時磁碟機別名。\n此別名會保持 Windows 路徑足夠短，讓安裝工具能穩定運作。\n\n正常行為\n目前 Nexus 設定、修復、更新或安裝工作完成後，此磁碟機會自動消失。\nNexus 執行時不需要進行任何操作。\n\n如果 Nexus 關閉或異常結束後此磁碟機仍然存在\n1. 確認 Nexus for ComfyUI 已完全結束。\n2. 在此資料夾中雙擊 UNMOUNT_THIS_NEXUS_DRIVE.cmd。\n3. 僅在您要移除磁碟機時才確認 Windows 提示。\n\n安全性\n卸載指令碼只會移除指向此 Nexus 執行階段資料夾的臨時磁碟機別名。\n不會移除無關磁碟機或使用者建立的對應。"

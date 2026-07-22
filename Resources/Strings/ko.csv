@@ -1,13 +1,10 @@
 key,text
-command.menu.title,NEXUS 명령
-command.menu.subtitle,"서버, 설정, 아이덴티티"
 command.menu.settings,설정
 command.menu.about,NEXUS 정보
 command.menu.exit,NEXUS 종료
 common.close,닫기
 common.save,저장
 common.cancel,취소
-common.continue,계속
 common.delete,삭제
 common.rename,이름 변경
 common.open,열기
@@ -46,7 +43,6 @@ core_link.patch_local_hud_message,로컬 HUD 파일을 현재 ComfyUI custom nod
 core_link.hud_patch_complete_title,HUD 패치 완료
 core_link.hud_patch_failed_title,HUD 패치 실패
 core_link.bridge_patch_unavailable_title,Nexus Bridge 패치 불가
-core_link.bridge_patch_missing_hud_message,ComfyUI-HUD가 설치되어 있지 않거나 불완전합니다.\n\nTarget:\n{0}
 core_link.bridge_patch_missing_source_message,패키지된 Nexus bridge 파일을 찾을 수 없습니다.\n\nSource:\n{0}
 core_link.patch_nexus_bridge_title,Nexus Bridge 패치
 core_link.patch_nexus_bridge_message,패키지된 Nexus bridge 파일을 독립 ComfyUI-NexusBridge 확장에 복사할까요?\n\nSource:\n{0}\n\nTarget:\n{1}
@@ -129,14 +125,13 @@ views.overlays.loading_overlay_view.recover_runtime_and_boot_message,"ComfyUI �
 views.overlays.loading_overlay_view.preparing_runtime_cleanup_recovery,런타임 정리 및 복구를 준비 중입니다.\n작업이 완료될 때까지 입력이 제한됩니다.
 views.overlays.loading_overlay_view.stopping_runtime_processes,런타임 프로세스를 중지하고 LocalRuntime을 정리하는 중입니다.\n
 views.overlays.loading_overlay_view.retry_cleanup,정리 재시도
-views.overlays.loading_overlay_view.runtime_cleanup_complete_setup,런타임 정리가 완료되었습니다. 설정을 재개합니다.
 views.overlays.loading_overlay_view.backend_alive_waiting_for_port,백엔드 프로세스가 활성 상태입니다.\nComfyUI 포트 연결을 기다리는 중입니다.
 views.overlays.loading_overlay_view.repairing_runtime_before_backend_launch,백엔드 시작 전 런타임 의존성을 복구 중입니다.\n실시간 로그가 아래에 표시됩니다.
 views.overlays.loading_overlay_view.starting_backend_process,ComfyUI 서버를 시작하고 있습니다.\n실시간 서버 로그를 아래에 표시합니다.
 views.overlays.loading_overlay_view.maintenance_completed_setup,유지 관리가 완료되었습니다.\n설정을 재개합니다.
 views.overlays.loading_overlay_view.backend_ready_handoff,ComfyUI 서버 준비가 완료되었습니다.\nNexus 인터페이스를 연결합니다.
 views.overlays.loading_overlay_view.backend_online_title,백엔드 온라인
-views.overlays.loading_overlay_view.comfyui_ready_loading_nexus_interface,ComfyUI 준비 완료. Nexus 인터페이스를 로드합니다.
+views.overlays.loading_overlay_view.comfyui_ready_loading_nexus_interface,ComfyUI 준비 완료.\nNexus 인터페이스를 로드합니다.
 views.overlays.loading_overlay_view.finalizing_nexus_link,NEXUS 링크 마무리 중...
 views.overlays.loading_overlay_view.nexus_app_entry_not_connected,Nexus App Entry가 연결되지 않았습니다.
 views.overlays.loading_overlay_view.booting,부팅 중
@@ -153,7 +148,7 @@ views.overlays.loading_overlay_view.use_compact_host_without_spaces,공백이 �
 views.overlays.loading_overlay_view.set_port_used_when_nexus_starts_comfyui,Nexus가 ComfyUI를 시작할 때 사용할 포트를 설정하세요.
 views.overlays.loading_overlay_view.use_port_between_1_and_65535,1에서 65535 사이의 포트를 사용하세요.
 views.overlays.loading_overlay_view.launching_nexus,Nexus 실행 중
-views.overlays.loading_overlay_view.setup_complete_initializing_nexus_shell,설정이 완료되었습니다. Nexus 셸을 초기화합니다.
+views.overlays.loading_overlay_view.setup_complete_initializing_nexus_shell,설정이 완료되었습니다.\nNexus 셸을 초기화합니다.
 views.overlays.loading_overlay_view.system_booting,시스템 부팅 중...
 views.overlays.loading_overlay_view.launch_link_missing,실행 링크 누락
 views.overlays.loading_overlay_view.launch_failed,실행 실패
@@ -190,7 +185,6 @@ views.overlays.settings_overlay_view.tools,도구
 views.overlays.settings_overlay_view.server,서버
 views.overlays.settings_overlay_view.maintenance,유지 관리
 views.overlays.settings_overlay_view.extensions,확장 기능
-views.overlays.settings_overlay_view.about,정보
 views.overlays.settings_overlay_view.runtime_source,런타임 소스
 views.overlays.settings_overlay_view.local,로컬
 views.overlays.settings_overlay_view.custom,사용자 정의
@@ -203,10 +197,10 @@ views.overlays.settings_overlay_view.comfy_core_source,ComfyUI 소스
 views.overlays.settings_overlay_view.comfy_core_source_remote_detail,원격 Git 소스.
 views.overlays.settings_overlay_view.comfy_core_source_builtin_detail,Nexus 호환 소스.
 views.overlays.settings_overlay_view.comfy_core_source_external_detail,외부 경로는 자체 소스를 사용합니다.
-views.overlays.settings_overlay_view.comfy_core_source_remote_scheduled,원격 소스 동기화를 예약했습니다. 저장 후 서버를 재시작하면 부팅 전에 적용됩니다.
-views.overlays.settings_overlay_view.comfy_core_source_builtin_scheduled,내장 호환 소스를 예약했습니다. 저장 후 서버를 재시작하면 부팅 전에 적용됩니다.
+views.overlays.settings_overlay_view.comfy_core_source_remote_scheduled,원격 소스 동기화를 예약했습니다.\n부팅 전에 적용하려면 저장 후 서버를 다시 시작하세요.
+views.overlays.settings_overlay_view.comfy_core_source_builtin_scheduled,내장 호환 소스를 예약했습니다.\n부팅 전에 적용하려면 저장 후 서버를 다시 시작하세요.
 views.overlays.settings_overlay_view.comfy_core_source_unchanged,저장된 ComfyUI 소스 설정과 같습니다.
-views.overlays.settings_overlay_view.comfy_core_source_builtin_check,내장 호환 소스는 Nexus가 관리합니다. 소스 옵션을 바꾸고 재시작하면 적용됩니다.
+views.overlays.settings_overlay_view.comfy_core_source_builtin_check,Nexus가 내장 호환 소스를 관리합니다.\n적용하려면 소스 옵션을 변경하고 서버를 다시 시작하세요.
 views.overlays.settings_overlay_view.system,시스템
 views.overlays.settings_overlay_view.built_in,내장
 views.overlays.settings_overlay_view.runtime_mode,런타임 모드
@@ -235,12 +229,12 @@ settings.maintenance.queue_title,유지 관리 작업 준비 중
 settings.maintenance.queue_detail,선택한 유지 관리 작업을 다음 부팅 체크리스트에 추가합니다...
 settings.maintenance.reset_settings_title,Nexus 설정을 초기화할까요?
 settings.maintenance.reset_settings_message,nexus_settings.json을 기본값으로 되돌립니다.\n설치된 런타임 파일, 백업, 외부 ComfyUI 폴더, 외부 모델 라이브러리는 삭제하지 않습니다.\n유지 관리 작업 후 Nexus는 setup으로 돌아갑니다.
-settings.maintenance.reset_settings_scheduled,설정 초기화를 예약했습니다. 유지 관리 복구를 준비합니다...
+settings.maintenance.reset_settings_scheduled,설정 초기화를 예약했습니다.\n유지 관리 복구를 준비하는 중...
 settings.maintenance.purge_runtime_title,로컬 런타임을 초기화할까요?
 settings.maintenance.purge_runtime_message,"Nexus가 관리하는 런타임 파일을 삭제합니다:\n{0}\n\n삭제 대상에는 built-in ComfyUI, built-in Python/Git, 관리되는 .venv, 내부 models, LocalRuntime/Installed 안의 관리 custom_nodes가 포함됩니다.\n\n외부 ComfyUI 폴더와 외부 모델 라이브러리는 삭제하지 않습니다.\n아래 백업 위치의 백업은 유지됩니다:\n{1}\n\n내부 models 또는 custom_nodes를 보존해야 한다면 먼저 백업하세요."
 settings.maintenance.purge_runtime_queue_title,런타임 초기화 준비 중
 settings.maintenance.purge_runtime_queue_detail,유지 관리 복구 체크리스트를 준비합니다...
-settings.maintenance.purge_runtime_scheduled,로컬 런타임 초기화를 예약했습니다. 유지 관리 복구를 준비합니다...
+settings.maintenance.purge_runtime_scheduled,로컬 런타임 초기화를 예약했습니다.\n유지 관리 복구를 준비하는 중...
 settings.venv.create_title,.venv를 생성할까요?
 settings.venv.reset_title,.venv를 초기화할까요?
 settings.venv.delete_title,.venv를 삭제할까요?
@@ -254,15 +248,13 @@ settings.venv.queue_create_title,VENV 생성 준비 중
 settings.venv.queue_rebuild_title,VENV 재생성 준비 중
 settings.venv.queue_delete_title,VENV 삭제 준비 중
 settings.venv.queue_detail,선택한 런타임 계획을 저장하고 다음 부팅 체크리스트를 갱신합니다...
-settings.venv.create_scheduled,.venv 생성을 예약했습니다. 서버를 재시작하면 부팅 전에 생성됩니다.
-settings.venv.rebuild_scheduled,.venv 재생성을 예약했습니다. 서버를 재시작하면 부팅 전에 다시 생성됩니다.
-settings.venv.delete_scheduled,.venv 삭제를 예약했습니다. 서버를 재시작하면 부팅 전에 삭제됩니다.
+settings.venv.create_scheduled,.venv 생성을 예약했습니다.\n부팅 전에 생성하려면 서버를 다시 시작하세요.
+settings.venv.rebuild_scheduled,.venv 다시 만들기를 예약했습니다.\n부팅 전에 다시 만들려면 서버를 다시 시작하세요.
+settings.venv.delete_scheduled,.venv 삭제를 예약했습니다.\n부팅 전에 제거하려면 서버를 다시 시작하세요.
 views.overlays.settings_overlay_view.runtime_backup,런타임 백업
-views.overlays.settings_overlay_view.create_or_restore_manual_runtime_backups_before_risky_ma,중요 작업 전 런타임 백업을 생성하거나 복원하세요.
 views.overlays.settings_overlay_view.backup,백업
 views.overlays.settings_overlay_view.restore,복원
 views.overlays.settings_overlay_view.open_backups,백업 폴더 열기
-views.overlays.settings_overlay_view.backups_can_be_large_delete_or_move_them_after_use_to_fr,디스크 공간 확보를 위해 불필요한 백업은 삭제하세요.
 views.overlays.settings_overlay_view.settings_reset,설정 초기화
 views.overlays.settings_overlay_view.reset_nexus_settings_to_defaults_installed_runtime_files,Nexus 설정을 기본값으로 초기화합니다. (설치 파일은 유지)
 views.overlays.settings_overlay_view.reset_settings,설정 초기화
@@ -301,13 +293,13 @@ settings.extensions.confirm_sync_message,다음 부팅 때 선택한 확장 기�
 settings.extensions.confirm_reinstall_message,다음 부팅 때 선택한 확장 기능 폴더를 삭제하고 새로 clone한 뒤 설치 과정을 예약합니다.\n\n선택 항목:\n- {0}
 settings.extensions.queue_sync,동기화 예약
 settings.extensions.queue_reinstall,재설치 예약
-settings.extensions.sync_scheduled,선택한 확장 기능 동기화/업데이트를 예약했습니다. 서버를 재시작하면 부팅 전에 실행됩니다.
-settings.extensions.reinstall_scheduled,선택한 확장 기능 재설치를 예약했습니다. 서버를 재시작하면 부팅 전에 실행됩니다.
+settings.extensions.sync_scheduled,선택한 확장 기능 동기화 또는 업데이트를 예약했습니다.\n부팅 전에 실행하려면 서버를 다시 시작하세요.
+settings.extensions.reinstall_scheduled,선택한 확장 기능 재설치를 예약했습니다.\n부팅 전에 실행하려면 서버를 다시 시작하세요.
 settings.extensions.repair_queued,관리 확장 기능 복구가 다음 부팅에 예약되어 있습니다.
 settings.extensions.scanning_status,Nexus 관리 확장 기능을 스캔하는 중...
-settings.extensions.scan_ready,모든 관리 확장 기능이 준비되었습니다. 폴더: {0}
-settings.extensions.scan_missing,누락된 관리 확장 기능이 있습니다. 폴더: {0}
-settings.extensions.scan_failed_status,확장 기능 스캔에 실패했습니다. 폴더: {0}
+settings.extensions.scan_ready,모든 관리 확장 기능이 준비되었습니다.\n폴더: {0}
+settings.extensions.scan_missing,누락된 관리 확장 기능이 있습니다.\n폴더: {0}
+settings.extensions.scan_failed_status,확장 기능 스캔에 실패했습니다.\n폴더: {0}
 settings.extensions.pending_title_all,관리 확장 기능 수정
 settings.extensions.pending_title_count,관리 확장 기능 {0}개 수정
 settings.extensions.pending_detail_all,Nexus가 관리하는 필수 커스텀 노드만 동기화/재설치합니다. 다른 커스텀 노드는 건드리지 않습니다.
@@ -390,16 +382,9 @@ views.overlays.settings_overlay_view.full_process_output_for_the_latest_settings
 views.rail.rail_view.assets,애셋
 views.rail.rail_view.media_assets,미디어 애셋
 views.rail.rail_view.node_library,노드 라이브러리
-views.rail.rail_view.comfyui_assets,ComfyUI 미디어 애셋
 views.rail.rail_view.toggle_apps,앱 전환
 views.rail.rail_view.templates,템플릿
 views.rail.rail_view.settings,설정
-views.rail.rail_view.main_menu,메인 메뉴
-views.rail.tools.apps.apps_view.apps,앱
-views.rail.tools.apps.apps_view.workflow_designer,워크플로우 디자이너
-views.rail.tools.apps.apps_view.advanced_node_graph_orchestration_and_management,고급 노드 그래프 관리 및 구성.
-views.rail.tools.apps.apps_view.asset_manager,애셋 매니저
-views.rail.tools.apps.apps_view.centralized_control_for_all_your_models_and_outputs,모델 및 결과물의 중앙 관리 제어.
 views.rail.tools.assets.assets_browser_view.assets,애셋
 views.rail.tools.assets.assets_browser_view.current_location,현재 위치
 views.rail.tools.assets.assets_browser_view.model_libraries,모델 라이브러리
@@ -415,7 +400,6 @@ views.rail.tools.assets.assets_browser_view.updating_assets,애셋 업데이트 
 views.rail.tools.media_assets.media_assets_view.title,미디어 애셋
 views.rail.tools.media_assets.media_assets_view.refresh,미디어 애셋 새로고침
 views.rail.tools.media_assets.media_assets_view.open_folder,현재 미디어 폴더 열기
-views.rail.tools.media_assets.media_assets_view.open_folder_short,폴더
 views.rail.tools.media_assets.media_assets_view.output,Output
 views.rail.tools.media_assets.media_assets_view.input,Input
 views.rail.tools.media_assets.media_assets_view.output_feed_title,생성 결과
@@ -424,7 +408,6 @@ views.rail.tools.media_assets.media_assets_view.empty_title,표시할 미디어 
 views.rail.tools.media_assets.media_assets_view.empty_description,생성되거나 가져온 이미지 파일이 여기에 표시됩니다.
 views.rail.tools.media_assets.media_assets_view.loading_title,썸네일 준비 중
 views.rail.tools.media_assets.media_assets_view.loading_description,현재 미디어 폴더를 스캔하고 있습니다...
-views.rail.tools.media_assets.media_assets_view.delete_selected_count,선택한 미디어 파일 {0}개
 views.rail.tools.media_assets.media_assets_view.delete_selected_message,선택한 미디어 파일 {0}개를 삭제할까요?
 views.rail.tools.media_assets.media_assets_view.sort_recent_desc,최신순 ↓
 views.rail.tools.media_assets.media_assets_view.sort_recent_asc,오래된순 ↑
@@ -436,7 +419,6 @@ views.rail.tools.media_assets.media_assets_view.move_to,이동...
 views.rail.tools.media_assets.media_assets_view.move_picker_title,미디어 파일 이동
 views.rail.tools.media_assets.media_assets_view.move_confirm_title,미디어 파일 이동
 views.rail.tools.media_assets.media_assets_view.move_confirm_message,선택한 미디어 파일 {0}개를 이동할까요?\n원본 파일은 현재 위치에서 제거됩니다.\n대상: {1}
-views.rail.tools.media_assets.media_assets_view.move_conflict_title,이름 충돌
 views.rail.tools.media_assets.media_assets_view.move_conflict_message,대상 위치에 같은 이름의 파일이 있습니다.\n충돌하는 파일은 자동으로 이름을 바꿔 이동합니다.
 views.rail.tools.media_assets.media_assets_view.move,이동
 views.rail.tools.node_library.node_library_view.expand_all,모두 펼치기
@@ -455,8 +437,6 @@ views.rail.tools.node_library.node_library_view.clear_search,노드 검색 지�
 views.rail.tools.node_library.node_library_view.clear_search_help,노드 검색어를 지웁니다.
 views.rail.tools.node_library.node_library_view.updating_nodes,노드 업데이트 중...
 views.shell.header_toolbar_tray_view.enter_app_mode,앱 모드
-views.shell.header_toolbar_tray_view.workflow_actions,워크플로우 작업
-views.shell.header_toolbar_tray_view.graph,그래프
 views.shell.header_toolbar_tray_view.menu,메뉴
 views.shell.header_toolbar_tray_view.main_menu,메인 메뉴
 views.shell.header_toolbar_tray_view.jobs,작업
@@ -490,8 +470,6 @@ views.shell.header_view.no_workflow_selected,워크플로우 미선택
 views.overlays.settings_overlay_view.language,언어
 views.overlays.settings_overlay_view.choose_the_language_used_by_the_nexus_shell,사용할 언어를 선택하세요.
 views.overlays.settings_overlay_view.select_language,언어 선택
-views.rail.rail_view.transition_loading_title,준비 중
-views.rail.rail_view.transition_loading_description,활성 패널을 안정화하고 있습니다...
 views.overlays.media_viewer.delete_tooltip,현재 미디어 파일 삭제
 views.overlays.media_viewer.close_tooltip,미디어 뷰어 닫기
 views.overlays.media_viewer.zoom,확대
@@ -505,7 +483,6 @@ views.overlays.media_viewer.esc_key,ESC
 views.overlays.media_viewer.drag_key,DRAG
 views.overlays.media_viewer.previous_next,이전 / 다음
 views.overlays.media_viewer.move_image,이미지 이동
-views.overlays.media_viewer.pan_freely,드래그 이동
 views.overlays.media_viewer.play_pause,재생 / 일시정지
 views.overlays.media_viewer.zoom_in,확대
 views.overlays.media_viewer.zoom_out,축소
@@ -550,12 +527,6 @@ model_thumbnail.set_primary_failed_title,대표 썸네일 설정 실패
 model_thumbnail.set_primary_failed_message,Nexus가 선택한 이미지를 대표 썸네일로 설정하지 못했습니다.
 model_thumbnail.set_primary_complete_title,대표 썸네일 변경 완료
 model_thumbnail.set_primary_complete_message,대표 썸네일이 변경되었습니다: {0}
-views.overlays.product_setup_view.vanguard,뱅가드
-views.overlays.product_setup_view.architect,아키텍트
-views.overlays.product_setup_view.venv,VENV
-views.overlays.settings_overlay_view.python_source,Python 소스
-views.overlays.settings_overlay_view.venv,VENV
-views.overlays.settings_overlay_view.direct,직접
 workflow.dialog.workflow_missing_title,워크플로우 없음
 workflow.dialog.tracked_workflow_missing_message,추적 중인 워크플로우 파일이 더 이상 존재하지 않습니다.
 workflow.dialog.rename_file_title,워크플로우 파일 이름 변경
@@ -566,7 +537,7 @@ workflow.dialog.file_exists_title,파일이 이미 있음
 workflow.dialog.file_exists_message,{0} 파일이 이미 있습니다.
 workflow.dialog.workflow_path_not_found,{0} 파일을 찾을 수 없습니다.
 workflow.batch_operation.blocker_title,워크플로우 업데이트 중
-workflow.batch_operation.blocker_detail,{0}개 항목을 처리하고 있습니다. 잠시 기다려 주세요...
+workflow.batch_operation.blocker_detail,{0}개 항목을 처리하는 중입니다.\n잠시만 기다려 주세요...
 workflow.bookmark_hud.bookmarked,북마크됨
 workflow.bookmark_hud.available,사용 가능
 workflow.bookmark_hud.no_workflow_files,설정된 ComfyUI의 workflows 폴더에서 워크플로우 파일을 찾지 못했습니다.
@@ -588,7 +559,6 @@ views.rail.tools.assets.assets_browser_view.rail_error,레일 오류: {0}
 views.rail.tools.assets.file_operations.move_title,파일 이동
 views.rail.tools.assets.file_operations.move_button,이동
 views.rail.tools.assets.file_operations.move_single_message,'{0}' 항목을 '{1}' 위치로 이동할까요?
-views.rail.tools.assets.file_operations.move_multiple_message,{0}개 항목을 '{1}' 위치로 이동할까요?
 views.rail.tools.assets.file_operations.move_multiple_file_message,{0}개 파일을 '{1}' 위치로 이동할까요?\n\n{2}
 views.rail.tools.assets.file_operations.move_more_items_message,...외 {0}개 파일
 views.rail.tools.assets.file_operations.new_folder_name,새 폴더
@@ -644,8 +614,6 @@ setup.model_library.title,외부 모델 라이브러리
 setup.model_library.description,용량이 큰 모델을 ComfyUI 밖에 따로 보관할 수 있습니다.\n재설치·백업·여러 ComfyUI 공유가 더 쉬워집니다.
 setup.model_library.not_connected,연결된 외부 모델 라이브러리가 없습니다.\n선택 사항이며 나중에 Settings에서 추가할 수 있습니다.
 setup.model_library.connected_count,외부 모델 라이브러리 루트 {0}개가 연결되었습니다.\n다음 ComfyUI 시작부터 적용됩니다.
-setup.model_library.unchanged,선택한 모델 라이브러리가 이미 연결되어 있습니다.
-setup.model_library.duplicate,이미 등록된 모델 라이브러리입니다.
 setup.model_library.folder_picker_title,모델 라이브러리 폴더 선택
 setup.model_library.remove_failed,선택한 모델 라이브러리를 제거할 수 없습니다.
 model_libraries.service.duplicate_path,이미 등록된 모델 라이브러리입니다: {0}
@@ -697,15 +665,12 @@ settings.runtime_backup.format_changed,백업 형식을 변경했습니다.\n백
 settings.runtime_backup.operation_failed,런타임 백업에 실패했습니다.\n{0}
 settings.runtime_backup.backup_complete,런타임 백업을 완료했습니다.\n{0}
 settings.runtime_backup.restore_confirm_title,런타임 백업을 복원할까요?
-settings.runtime_backup.restore_confirm_message,선택한 백업을 현재 ComfyUI 런타임에 복사합니다.\n복원 후 서버를 재시작해야 파일을 다시 읽습니다.
-settings.runtime_backup.restore_complete,런타임 백업을 복원했습니다.\n복원한 데이터를 사용하려면 서버를 재시작하세요.
 settings.runtime_backup.delete_title,런타임 백업 삭제
 settings.runtime_backup.delete_confirm_title,런타임 백업을 삭제할까요?
 settings.runtime_backup.delete_confirm_message,선택한 Nexus 백업을 영구적으로 삭제합니다.\n\n{0}\n\n현재 ComfyUI 런타임에는 영향을 주지 않습니다.
 settings.runtime_backup.delete_complete,런타임 백업을 삭제했습니다.
 settings.runtime_backup.status_complete,완료
 settings.runtime_backup.status_incomplete,미완료
-settings.runtime_backup.ready_to_restore,선택한 백업을 복원할 준비가 되었습니다.
 settings.runtime_backup.none_selected,선택한 런타임 백업이 없습니다.
 settings.runtime_backup.ready_to_delete,{0} 백업을 삭제 대상으로 선택했습니다.
 settings.runtime_backup.open_failed,런타임 백업 폴더를 열 수 없습니다.
@@ -722,7 +687,6 @@ settings.runtime_backup.restore_merge_complete_restarting,런타임 병합 복�
 settings.runtime_backup.restore_merge_failed,런타임 병합 복원에 실패했습니다.\n{0}
 settings.runtime_backup.blocker_title,런타임 복원 중
 settings.runtime_backup.blocker_preparing,안전한 병합 복원을 위해 ComfyUI를 준비합니다...
-settings.runtime_backup.blocker_stopping_server,ComfyUI 서버를 안전하게 중지합니다...
 settings.runtime_backup.blocker_merging,검증된 백업 파일을 병합합니다...
 settings.runtime_backup.blocker_complete,런타임 복원을 완료했습니다.
 settings.runtime_backup.restore_no_changes_title,복원할 변경 사항 없음
@@ -806,10 +770,10 @@ setup.status.config,설정
 setup.status.edit,편집
 setup.common.probing,시스템 환경을 점검하는 중...
 setup.common.pending_detail,대기 중...
+setup.common.open_link,다운로드 링크 열기
 setup.common.option_install_builtin,내장 설치
 setup.common.option_manual_selection,수동 선택
 setup.common.option_keep_next,기존 항목 유지 (다음)
-setup.common.install_service_missing,설치 서비스가 초기화되지 않았습니다.
 setup.common.probe_failed,{0} 점검 실패: {1}
 setup.git.title,Git Core Engine
 setup.git.description,ComfyUI와 custom node를 동기화하기 위한 버전 관리 시스템입니다.
@@ -825,13 +789,14 @@ setup.git.using_builtin,내장 Git v{0} 사용 중
 setup.git.custom_selected,Custom Git 경로를 선택했습니다.
 setup.git.using_custom,Custom Git 사용 중: {0}
 setup.git.system_unavailable,System Git이 없거나 접근할 수 없습니다. Built-in 모드로 바꾸거나 전역 Git을 다시 설치하세요.
-setup.git.install_service_missing,설치 서비스가 초기화되지 않아 이 단계에서 Git 패키지를 압축 해제할 수 없습니다.
 setup.git.extract_success,Git 패키지를 압축 해제했습니다.
 setup.git.extract_failed,Git 압축 해제 실패: {0}
 setup.python.title,Python Runtime
 setup.python.description,ComfyUI backend를 실행하는 독립 Python 엔진입니다.
 setup.python.system_detected,System Python (v{0})을 감지했습니다.
 setup.python.system_missing,System Python을 찾을 수 없습니다. 내장 설치가 필요합니다.
+setup.python.system_pip_unavailable,System Python은 찾았지만 pip을 사용할 수 없습니다. 내장을 사용하거나 다른 Python 실행 파일을 선택하세요.
+setup.python.system_unsupported_environment,System Python은 찾았지만 MSYS/MinGW 환경입니다. 내장 Python 또는 표준 Windows Python 설치를 사용하세요.
 setup.python.option_system,System Python 사용
 setup.python.option_system_description,System Python v{0}을 사용합니다.
 setup.python.option_builtin_description,격리된 Python runtime을 설치합니다.
@@ -842,12 +807,15 @@ setup.python.using_builtin,내장 Python v{0} 사용 중
 setup.python.custom_selected,Custom Python 경로를 선택했습니다.
 setup.python.using_custom,Custom Python 사용 중: {0}
 setup.python.system_unavailable,System Python을 선택했지만 사용할 수 없습니다. Built-in으로 전환하세요.
+setup.python.selected_pip_unavailable,선택한 Python에서 사용할 수 있는 pip을 찾지 못했습니다. 내장을 사용하거나 다른 Python 실행 파일을 선택하세요.
+setup.python.selected_unavailable,선택한 Python 실행 파일을 시작할 수 없습니다. 내장을 사용하거나 다른 Python 실행 파일을 선택하세요.
+setup.python.selected_unsupported_environment,선택한 Python은 지원하지 않는 MSYS/MinGW 환경입니다. 내장 Python 또는 표준 Windows Python 설치를 선택하세요.
 setup.python.install_success,Python runtime을 설치했습니다.
 setup.python.install_failed,Python runtime 설치 실패: {0}
 setup.comfy_core.title,ComfyUI Core & Venv
+setup.comfy_core.open_installation,ComfyUI 설치 경로 열기
 setup.comfy_core.description,메인 backend 소스 코드와 Python virtual environment입니다.
 setup.comfy_core.ready_to_install,ComfyUI Core와 .venv를 설치할 준비가 되었습니다.
-setup.comfy_core.option_default_path,기본 경로 사용
 setup.comfy_core.option_remote_latest,원격 최신
 setup.comfy_core.option_remote_latest_description,Git 원격 최신 ComfyUI.
 setup.comfy_core.option_builtin_source,내장 호환 버전
@@ -874,6 +842,8 @@ setup.base_model.option_browser_download_description,모델 URL을 엽니다.\n�
 setup.base_model.option_skip,나중에 하기
 setup.base_model.skipped,Base model 다운로드를 건너뛰었습니다.
 setup.base_model.browser_download_started,브라우저에서 모델 다운로드를 열었습니다.\n완료 후 아래 경로에 넣어주세요.
+setup.base_model.browser_download_requested,자동 다운로드가 시작되지 않으면 아래 링크를 클릭하세요.\n완료된 파일은 checkpoints 폴더에 넣어주세요.
+setup.base_model.open_checkpoints,checkpoints 경로 열기
 setup.base_model.browser_open_failed,모델 다운로드 URL을 열 수 없습니다.
 setup.base_model.browser_open_failed_with_error,모델 다운로드 URL을 열 수 없습니다: {0}
 setup.base_model.download_success,Base model을 다운로드했습니다.
@@ -884,7 +854,7 @@ setup.extensions.item_installed,{0}: 설치됨
 setup.extensions.item_pending,{0}: 설치 대기
 setup.extensions.check_failed,Extension 점검 실패: {0}
 setup.extensions.option_install,Extensions 설치
-setup.extensions.prepare_success,관리 대상 extensions를 준비했습니다. Python 설치 스크립트는 서버 부팅 전에 실행됩니다.
+setup.extensions.prepare_success,관리 확장 기능을 준비했습니다.\n서버 부팅 전에 Python 설치 스크립트를 실행합니다.
 setup.extensions.install_failed,Manager/Extensions 설치 실패: {0}
 common.next,다음
 setup.action.launch_nexus,NEXUS 실행
@@ -940,10 +910,9 @@ loading.bridge_timeout_title,Nexus 연결 시간 초과
 loading.bridge_timeout_detail,Nexus가 ComfyUI와의 연결을 완료하지 못했습니다. Nexus bridge 확장을 확인한 후 다시 시도하세요.
 loading.bridge_timeout_status,NEXUS CONNECTION TIMEOUT // SETUP AVAILABLE
 toast.interrupting_job,현재 작업을 중단하는 중...
-setup.gpu.scanning,스캔 중...
 setup.console.boot_canceled,서버가 준비되기 전에 부팅 시퀀스가 취소되었습니다.
 setup.console.boot_failed_with_message,부팅 시퀀스 실패: {0}
-setup.console.maintenance_completed,Setup maintenance가 완료되었습니다. 부팅 전에 설정을 계속 진행하세요.
+setup.console.maintenance_completed,설치 유지 관리가 완료되었습니다.\n부팅 전에 설정을 계속 진행하세요.
 views.shell.header_view.nexus_status,Nexus 상태
 views.shell.header_view.nexus_status_help,현재 Nexus 상태 동작을 엽니다.
 views.rail.rail_view.collapse,레일 접기
@@ -960,14 +929,6 @@ views.overlays.canvas_toolbar_view.map_help,ComfyUI 미니맵을 전환합니다
 views.overlays.canvas_toolbar_view.links_help,ComfyUI 링크 표시를 전환합니다.
 views.shell.control_deck_view.reboot,시스템 재부팅
 views.shell.control_deck_view.reboot_help,현재 Nexus 설정으로 ComfyUI 백엔드를 다시 시작합니다.
-views.shell.control_deck_view.bridge_trace,Bridge 추적
-views.shell.control_deck_view.bridge_trace_help,Nexus Bridge 상세 진단을 전환합니다.
-views.shell.control_deck_view.web_logs,Web 로그
-views.shell.control_deck_view.web_logs_help,ComfyUI WebView 로그 전달을 전환합니다.
-views.shell.control_deck_view.devtools,DevTools
-views.shell.control_deck_view.devtools_help,WebView DevTools 접근을 전환합니다.
-views.shell.control_deck_view.ui_isolation,UI 격리
-views.shell.control_deck_view.ui_isolation_help,ComfyUI Web UI 격리 규칙을 전환합니다.
 views.shell.control_deck_view.patch_hud,로컬 HUD 패치
 views.shell.control_deck_view.patch_hud_help,로컬 HUD 패치를 활성 ComfyUI custom nodes 폴더에 복사합니다.
 views.shell.control_deck_view.patch_bridge,Nexus Bridge 패치
@@ -1003,3 +964,4 @@ views.overlays.command_menu_view.about_help,Nexus 버전과 런타임 정보를 
 views.overlays.command_menu_view.exit_help,Nexus를 종료합니다. ComfyUI가 실행 중이면 서버 처리 방식을 선택합니다.
 views.overlays.canvas_mode_menu_view.select_help,노드와 캔버스 오브젝트를 선택하는 모드입니다.
 views.overlays.canvas_mode_menu_view.hand_help,캔버스를 이동하는 hand 모드입니다.
+tooling.path.drive_notice,"Nexus 임시 설치 도구 드라이브\n\n이 드라이브가 있는 이유\nNexus는 Python, Git, pip, 압축 해제 같은 설치 도구가 실행되는 동안만 임시 드라이브 별칭을 만듭니다.\n이 별칭은 Windows 경로를 짧게 유지해 설치 도구가 안정적으로 작동하게 합니다.\n\n정상 동작\n현재 Nexus 설치, 복구, 업데이트, 설치 작업이 완료되면 드라이브는 자동으로 사라집니다.\nNexus가 실행 중일 때는 아무 작업도 필요하지 않습니다.\n\nNexus가 종료되거나 비정상 종료 후에도 드라이브가 남아 있는 경우\n1. Nexus for ComfyUI가 완전히 종료되었는지 확인합니다.\n2. 이 폴더에서 UNMOUNT_THIS_NEXUS_DRIVE.cmd를 더블클릭합니다.\n3. 드라이브를 제거하기 원할 때만 Windows 확인 창에서 승인합니다.\n\n안전성\n제거 스크립트는 이 Nexus 런타임 폴더를 가리키는 임시 드라이브 별칭만 제거합니다.\n관계없는 드라이브와 사용자가 만든 매핑은 제거하지 않습니다."
